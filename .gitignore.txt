@@ -1,0 +1,13 @@
+# Backend
+bin/
+obj/
+.vs/
+
+# Frontend
+node_modules/
+build/
+
+# General
+.env
+*.log
+appsettings.Development.json

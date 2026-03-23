@@ -1,0 +1,447 @@
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\appsettings.Development.json
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\appsettings.json
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\SmartInventory.staticwebassets.endpoints.json
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\SmartInventory.exe
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\SmartInventory.deps.json
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\SmartInventory.runtimeconfig.json
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\SmartInventory.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\SmartInventory.pdb
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.csproj.AssemblyReference.cache
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.GeneratedMSBuildEditorConfig.editorconfig
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.AssemblyInfoInputs.cache
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.AssemblyInfo.cs
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.csproj.CoreCompileInputs.cache
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.MvcApplicationPartsAssemblyInfo.cs
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.MvcApplicationPartsAssemblyInfo.cache
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\scopedcss\bundle\SmartInventory.styles.css
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\staticwebassets.build.json
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\staticwebassets.development.json
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\swae.build.ex.cache
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInv.3A85846C.Up2Date
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.dll
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\refint\SmartInventory.dll
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.pdb
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\SmartInventory.genruntimeconfig.cache
+D:\aspprojects\SmartInventory\SmartInventory\obj\Debug\net8.0\ref\SmartInventory.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Azure.Core.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Azure.Identity.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Humanizer.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.ClientModel.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.CodeDom.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Memory.Data.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\aspprojects\SmartInventory\SmartInventory\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\appsettings.Development.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\appsettings.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.staticwebassets.endpoints.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.exe
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.deps.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.runtimeconfig.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.pdb
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Azure.Core.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Azure.Identity.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Humanizer.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.ClientModel.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.CodeDom.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.csproj.AssemblyReference.cache
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.GeneratedMSBuildEditorConfig.editorconfig
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.AssemblyInfoInputs.cache
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.AssemblyInfo.cs
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.csproj.CoreCompileInputs.cache
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.MvcApplicationPartsAssemblyInfo.cs
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.MvcApplicationPartsAssemblyInfo.cache
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\scopedcss\bundle\SmartInventory.styles.css
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.build.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.development.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\swae.build.ex.cache
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInv.3A85846C.Up2Date
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\refint\SmartInventory.dll
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.pdb
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.genruntimeconfig.cache
+D:\Myprojects\SmartInventoryManagementSystem\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\ref\SmartInventory.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\appsettings.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.staticwebassets.endpoints.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.exe
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.deps.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.runtimeconfig.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\SmartInventory.pdb
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.AssemblyInfo.cs
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\scopedcss\bundle\SmartInventory.styles.css
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInv.3A85846C.Up2Date
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\refint\SmartInventory.dll
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.pdb
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\SmartInventory.genruntimeconfig.cache
+C:\Users\Admin\Desktop\JobProjects\Smartinventory management system\SmartInventorybackend\SmartInventory\obj\Debug\net8.0\ref\SmartInventory.dll
